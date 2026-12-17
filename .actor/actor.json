@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "npi-healthcare-providers-mcp",
+  "title": "US Healthcare Providers & Clinics Lead Gen (CMS NPI)",
+  "description": "Extract verified US doctors, clinics, hospitals, dentists, and healthcare organizations directly from the official CMS NPPES NPI Registry API v2.1. Filter by specialty/taxonomy, state, city, ZIP, or provider type. Fast, keyless, zero-proxy, and MCP-ready for HealthTech lead gen and medical sales.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "./Dockerfile"
+}

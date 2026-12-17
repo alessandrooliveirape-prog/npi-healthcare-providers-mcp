@@ -1,0 +1,77 @@
+{
+  "title": "US Healthcare Providers (CMS NPI) Input",
+  "description": "Search the official US CMS NPPES NPI Registry API v2.1 for doctors, clinics, hospitals, and healthcare organizations.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "taxonomyDescription": {
+      "title": "Medical Specialty / Taxonomy (Optional)",
+      "type": "string",
+      "description": "Specialty keyword (e.g., 'Cardiology', 'Dentist', 'Internal Medicine', 'Dermatology', 'Clinic'). Defaults to 'Cardiology' if no other search criterion is provided.",
+      "editor": "textfield",
+      "default": "Cardiology",
+      "prefill": "Cardiology"
+    },
+    "organizationName": {
+      "title": "Organization / Clinic Name (Optional)",
+      "type": "string",
+      "description": "Optional healthcare organization name (supports trailing wildcard, e.g., 'Mayo Clinic*').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "firstName": {
+      "title": "Provider First Name (Optional)",
+      "type": "string",
+      "description": "Optional individual provider first name (NPI-1).",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "lastName": {
+      "title": "Provider Last Name (Optional)",
+      "type": "string",
+      "description": "Optional individual provider last name (NPI-1).",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "enumerationType": {
+      "title": "Provider Entity Type",
+      "type": "string",
+      "description": "Filter between individual practitioners (NPI-1), organizations/clinics (NPI-2), or both.",
+      "editor": "select",
+      "default": "ALL",
+      "enum": ["ALL", "NPI-1", "NPI-2"],
+      "enumTitles": ["All Providers (Individuals & Organizations)", "Individual Providers (NPI-1)", "Organizations / Clinics (NPI-2)"]
+    },
+    "state": {
+      "title": "US State Code (2 Letters, Optional)",
+      "type": "string",
+      "description": "Optional 2-letter US state abbreviation (e.g., CA, NY, TX, FL).",
+      "editor": "textfield",
+      "default": "CA",
+      "prefill": "CA"
+    },
+    "city": {
+      "title": "City (Optional)",
+      "type": "string",
+      "description": "Optional US city name (e.g., 'Los Angeles', 'Houston', 'Miami').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "postalCode": {
+      "title": "ZIP / Postal Code (Optional)",
+      "type": "string",
+      "description": "Optional 5-digit US ZIP code (e.g., '90210', '10001').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "maxItems": {
+      "title": "Max Providers to Extract",
+      "type": "integer",
+      "description": "Maximum number of NPI provider records to return (default 50, max 1200 per CMS API pagination window).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 1200
+    }
+  },
+  "required": []
+}

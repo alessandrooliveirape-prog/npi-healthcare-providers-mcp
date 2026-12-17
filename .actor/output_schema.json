@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US Healthcare Providers (CMS NPI) Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Healthcare Provider Leads",
+      "description": "Dataset items containing verified US doctors, clinics, and hospitals from the CMS NPPES NPI Registry.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

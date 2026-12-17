@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "npi": { "type": "string" },
+      "providerName": { "type": "string" },
+      "entityType": { "type": "string" },
+      "specialty": { "type": "string" },
+      "phone": { "type": "string" },
+      "location": { "type": "string" },
+      "state": { "type": "string" },
+      "status": { "type": "string" },
+      "registryUrl": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "US Healthcare Providers Overview",
+      "transformation": {
+        "fields": ["npi", "providerName", "entityType", "specialty", "phone", "location", "state", "status", "registryUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "npi": { "label": "NPI Number", "format": "text" },
+          "providerName": { "label": "Provider / Clinic Name", "format": "text" },
+          "entityType": { "label": "Entity Type", "format": "text" },
+          "specialty": { "label": "Primary Specialty", "format": "text" },
+          "phone": { "label": "Phone", "format": "text" },
+          "location": { "label": "Location", "format": "text" },
+          "state": { "label": "State", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "registryUrl": { "label": "CMS Registry Link", "format": "link" }
+        }
+      }
+    }
+  }
+}
